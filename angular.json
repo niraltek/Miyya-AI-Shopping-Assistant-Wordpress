@@ -21,7 +21,7 @@
         "build": {
           "builder": "@angular/build:application",
           "options": {
-            "outputPath": "dist/plugin-frontend",
+            "outputPath": "../wordpress-plugin/dist/plugin-frontend",
             "baseHref": "./",
             "browser": "src/main.ts",
             "tsConfig": "tsconfig.app.json",
@@ -89,12 +89,7 @@
           "defaultConfiguration": "development"
         },
         "test": {
-          "builder": "@angular/build:unit-test",
-          "options": {
-            "setupFiles": [
-              "src/test-setup.ts"
-            ]
-          }
+          "builder": "@angular/build:unit-test"
         }
       }
     }
